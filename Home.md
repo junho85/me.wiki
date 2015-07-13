@@ -5,3 +5,4 @@ Welcome to the junho85's wiki!
 * linkedin: https://www.linkedin.com/in/junho85
 * blog: http://junho85.pe.kr
 * wiki: http://wiki.junho85.pe.kr/
+* wiki: http://junho85.wikinamu.com/Home
